@@ -10,6 +10,7 @@ import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
 import com.example.realestate.R
+import com.example.realestate.ui.components.OptionRow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.navigation.compose.rememberNavController
 import androidx.compose.material3.Text
@@ -88,7 +89,17 @@ fun ProfileScreen(navController: NavController) {
                 )
             }
         }
-        item {Spacer(Modifier.height(24.dp))}
+        item { Spacer(Modifier.height(height = 24.dp)) }
+
+        item { OptionRow(title = "Account Information") }
+        item { OptionRow(title = "Security") }
+        item { OptionRow(title = "Notification") }
+        item { OptionRow(title = "Language") }
+        item { OptionRow(title = "Team & Condition") }
+        item { OptionRow(title = "Privacy Policy") }
+
+        item { Spacer(Modifier.height(height = 8.dp)) }
+
     }
 }
 
