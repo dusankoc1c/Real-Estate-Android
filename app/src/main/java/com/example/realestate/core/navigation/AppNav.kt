@@ -42,6 +42,7 @@ import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.ui.Alignment
 import androidx.navigation.compose.composable
 import com.example.realestate.feature.home.MainScreen
+import com.example.realestate.feature.profile.ProfileScreen
 import com.example.realestate.feature.splash.SplashScreen
 
 @Composable
@@ -78,6 +79,9 @@ fun AppNav() {
                     })
                 }
                 composable(route = Screen.Home.route) { MainScreen() }
+                composable(route = Screen.Profile.route) {
+                    ProfileScreen(navController)
+                }
             }
             if(showBottomBar){
                 BottomBar(
